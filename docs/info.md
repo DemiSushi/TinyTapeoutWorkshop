@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+VGA stripes show moving from left to right
 
 ## How to test
 
-Explain how to use your project
+Placeholder test
 
 ## External hardware
 
